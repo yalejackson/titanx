@@ -1,0 +1,36 @@
+# ONBOARD FLIGHT RECORDER EXTRACT
+# Airframe serial: H4-0931
+# Flight date: 9 September 2031. Downloaded after landing by maintenance duty.
+# Times UTC. One sample every 30 seconds. ALT_FT is altitude in feet. GS_KT is ground speed in knots.
+# Payload and camera channel: option not fitted on this airframe, not recorded.
+# Segment 3 (08:05:00 to 08:08:00): storage fault, samples unreadable.
+time_utc,mode,nav_ref,dist_to_ref_m,alt_ft,gs_kt,sample_status
+07:58:00,SURVEY,LEG WP-12>WP-13,-,2940,62,ok
+07:58:30,SURVEY,LEG WP-12>WP-13,-,2950,62,ok
+07:59:00,SURVEY,LEG WP-12>WP-13,-,2940,62,ok
+07:59:30,SURVEY,LEG WP-12>WP-13,-,2960,62,ok
+08:00:00,SURVEY,LEG WP-13>WP-14,-,2950,62,ok
+08:00:30,SURVEY,LEG WP-13>WP-14,-,2950,62,ok
+08:01:00,SURVEY,LEG WP-13>WP-14,-,2940,62,ok
+08:01:30,SURVEY,LEG WP-13>WP-14,-,2940,62,ok
+08:02:00,SURVEY,LEG WP-13>WP-14,-,2940,62,ok
+08:02:30,LINK-LOSS HOLD,HOLD WP-14,280,2950,58,ok
+08:03:00,LINK-LOSS HOLD,HOLD WP-14,320,2950,58,ok
+08:03:30,LINK-LOSS HOLD,HOLD WP-14,280,2940,58,ok
+08:04:00,LINK-LOSS HOLD,HOLD WP-14,320,2960,58,ok
+08:04:30,LINK-LOSS HOLD,HOLD WP-14,300,2950,58,ok
+08:05:00,--,--,--,--,--,UNREADABLE
+08:05:30,--,--,--,--,--,UNREADABLE
+08:06:00,--,--,--,--,--,UNREADABLE
+08:06:30,--,--,--,--,--,UNREADABLE
+08:07:00,--,--,--,--,--,UNREADABLE
+08:07:30,--,--,--,--,--,UNREADABLE
+08:08:00,--,--,--,--,--,UNREADABLE
+08:08:30,LINK-LOSS HOLD,HOLD WP-14,290,2940,58,ok
+08:09:00,LINK-LOSS HOLD,HOLD WP-14,300,2940,58,ok
+08:09:30,LINK-LOSS HOLD,HOLD WP-14,280,2960,58,ok
+08:10:00,RTB,LEG WP-14>BASE,-,2950,64,ok
+08:10:30,RTB,LEG WP-14>BASE,-,2910,64,ok
+08:11:00,RTB,LEG WP-14>BASE,-,2870,64,ok
+08:11:30,RTB,LEG WP-14>BASE,-,2830,64,ok
+08:12:00,RTB,LEG WP-14>BASE,-,2790,64,ok

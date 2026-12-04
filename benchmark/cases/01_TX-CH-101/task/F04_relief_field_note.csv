@@ -1,0 +1,6 @@
+relief_id,name,age,treated_utc,outcome,hospital_band,identity_check
+R-1,Nadya Corrin,31,08:55,referred to hospital,H-0412,-
+R-2,T. Ilveri,54,09:00,referred to hospital,H-0420,-
+R-3,Ruth Halden,63,09:10,referred to hospital,H-0417,-
+R-4,Anselm Dray,48,09:40,treated on scene,none,identity card checked against hospital intake records at 13:45 UTC: not a hospital patient
+R-5,Petra Lund,19,09:50,treated on scene,none,identity card checked against hospital intake records at 13:45 UTC: not a hospital patient

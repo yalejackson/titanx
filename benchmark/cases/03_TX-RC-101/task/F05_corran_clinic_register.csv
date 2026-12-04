@@ -1,0 +1,7 @@
+clinic_ref,date,time_local,name,sex,age,presenting,referral_slip,place_of_injury_patient_account,outcome
+CDC-2206,2031-03-22,07:10,"Venn, Carys",F,23,blood pressure check (booked),none,not applicable,"recorded, no treatment"
+CDC-2207,2031-03-22,08:05,"Hale, Mirren",F,34,laceration left shin,MP2-032,near the crossing,"sutured, discharged"
+CDC-2208,2031-03-22,08:20,"Hale, Tobin",M,19,hand injury,MP2-034,near the crossing,"X-ray, splint, review 29 Mar"
+CDC-2209,2031-03-22,08:50,"Orrin, Sabeth",F,52,scalp laceration,none,Crossing Lane,"sutured, discharged"
+CDC-2210,2031-03-22,09:30,"Darrow, Emil",M,45,chest pain,none,not applicable,"ECG normal, discharged"
+CDC-2211,2031-03-23,10:15,"Hale, Mirren",F,34,wound check,none,not applicable,healing

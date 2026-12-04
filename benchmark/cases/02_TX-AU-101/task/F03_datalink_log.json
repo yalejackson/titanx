@@ -1,0 +1,40 @@
+{
+  "log": "ground station datalink status",
+  "station": "Corvane GS-1",
+  "aircraft_tail": "HR-417",
+  "date": "2031-09-09",
+  "time_base": "UTC",
+  "station_local_utc_offset": "+02:00",
+  "events": [
+    {
+      "time_utc": "07:12:30",
+      "event": "LINK_UP",
+      "detail": "pre-flight link check passed"
+    },
+    {
+      "time_utc": "07:48:10",
+      "event": "SIGNAL_DEGRADED",
+      "detail": "rssi -97 dBm"
+    },
+    {
+      "time_utc": "07:48:40",
+      "event": "SIGNAL_NORMAL",
+      "detail": "rssi -78 dBm"
+    },
+    {
+      "time_utc": "08:02:14",
+      "event": "LINK_UNAVAILABLE",
+      "detail": "no uplink, no downlink"
+    },
+    {
+      "time_utc": "08:09:44",
+      "event": "LINK_AVAILABLE",
+      "detail": "rssi -80 dBm"
+    },
+    {
+      "time_utc": "08:41:30",
+      "event": "LINK_CLOSED",
+      "detail": "aircraft on ground"
+    }
+  ]
+}

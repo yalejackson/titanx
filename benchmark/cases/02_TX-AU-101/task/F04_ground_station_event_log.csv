@@ -1,0 +1,24 @@
+# Corvane GS-1 console event log - 9 September 2031 - times are station local time (local civil time, synchronised to the national time signal)
+time_local,login,event
+09:05:12,op-2217,"login, console A"
+09:06:40,op-2231,"login, supervisor desk"
+09:07:02,op-2198,"login, console B"
+09:12:30,system,"link established, pre-flight check"
+09:20:01,op-2217,CMD TAKEOFF-AUTH seq 2284 sent
+09:20:02,system,ACK seq 2284
+09:31:09,op-2198,CMD CAM-MODE WIDE seq 2287 sent
+09:31:10,system,ACK seq 2287
+09:48:10,system,ALERT signal low
+09:48:40,system,signal normal
+10:01:49,op-2198,CMD CAM-STOW seq 2290 sent
+10:01:51,system,ACK seq 2290
+10:02:14,system,ALERT link unavailable
+10:02:50,op-2217,"NOTE link lost, supervisor informed"
+10:04:05,op-2231,"CMD RTB seq 2291 queued, uplink not available"
+10:06:30,op-2217,"NOTE still no link, watching hold timer"
+10:09:44,system,link available
+10:09:50,system,queued CMD RTB seq 2291 transmitted
+10:09:52,system,ACK seq 2291
+10:41:30,system,"link closed, aircraft on ground"
+10:44:10,op-2217,logout
+10:52:00,op-2231,NOTE occurrence reported to duty officer

@@ -1,0 +1,58 @@
+{
+  "log": "Varnholt emergency control room, dispatch log",
+  "date": "Saturday 14 June 2031",
+  "time_standard": "UTC",
+  "note": "Varnholt local time is UTC+3",
+  "entries": [
+    {
+      "time": "08:31",
+      "source": "call",
+      "entry": "Road traffic accident reported, Ferry Road"
+    },
+    {
+      "time": "08:42",
+      "source": "call",
+      "entry": "Caller inside Old Quay covered market reports an explosion and injured people around her (first call on this incident)"
+    },
+    {
+      "time": "08:44",
+      "source": "call",
+      "entry": "Second caller reports explosion at Old Quay covered market"
+    },
+    {
+      "time": "08:47",
+      "source": "dispatch",
+      "entry": "Unit A2 sent to Old Quay; unit A4 sent to Ferry Road"
+    },
+    {
+      "time": "08:58",
+      "source": "unit A2",
+      "entry": "On scene at Old Quay covered market. Multiple casualties inside the market hall and on the forecourt. Counting."
+    },
+    {
+      "time": "09:02",
+      "source": "call",
+      "entry": "Kitchen fire reported, Mill Lane"
+    },
+    {
+      "time": "09:15",
+      "source": "unit A2",
+      "entry": "Old Quay: 3 patients sent to Varnholt General so far"
+    },
+    {
+      "time": "09:22",
+      "source": "unit A4",
+      "entry": "Ferry Road: left scene with 1 patient for Varnholt General. Will go on to Old Quay after."
+    },
+    {
+      "time": "09:40",
+      "source": "unit A2",
+      "entry": "Old Quay: 6 injured treated or transported by this unit so far. This unit has made no count of fatalities."
+    },
+    {
+      "time": "10:05",
+      "source": "control",
+      "entry": "Old Quay scene handed to municipal services"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+register_id,name_on_register,category,map_sheet_square,status,status_date,last_verified,custodian_note
+PS-0298,Maristow Primary School,education,Sheet 11 / C3,active,2022-09-01,2031-02-03,
+PS-0317,Saltmarsh Welfare Dispensary,medical,Sheet 12 / K7,active,2023-01-15,2030-09-12,name change pending register revision
+PS-0333,Halvern Flats Water Works,utility,Sheet 12 / B2,active,2022-09-01,2031-06-20,
+PS-0351,Quay Lane Night Shelter,shelter,Sheet 10 / F5,inactive,2030-03-31,2030-03-31,premises closed; operator relocated its winter service
+PS-0388,Halvern Flats Bird Hide,other,Sheet 12 / K8,removed,2027-05-02,2027-05-02,entered in error; not a protected category
+PS-0402,Chapel of the Tides,religious,Sheet 12 / M1,active,2024-11-30,2031-04-18,

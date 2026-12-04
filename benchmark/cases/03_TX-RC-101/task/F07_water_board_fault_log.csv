@@ -1,0 +1,16 @@
+date,time_local,station,event,entered_by
+2031-03-17,08:10,APS-1,Chlorine residual low. Dosing adjusted.,BL
+2031-03-19,14:10,APS-2,"Vibration alarm, pump P1. Reset. Inspection requested.",BL
+2031-03-20,11:20,APS-2,Inspection round completed (sheet IR-12/3). P1 vibration noted. P1 left in service at reduced duty.,JH
+2031-03-21,16:45,APS-3,Level sensor recalibrated.,KM
+2031-03-22,05:52,APS-2,Mains power loss. Station offline. Telemetry lost. Piped supply to Aldersey zone lost.,auto
+2031-03-22,06:30,APS-1,Routine dosing check.,BL
+2031-03-22,09:15,APS-2,Duty officer notified Northern Sector Command by radio relay.,BL
+2031-03-22,09:40,APS-2,"Crew on site. Control kiosk door buckled, control panel destroyed. P1 seized. Cause not determined. Site made safe.",JH
+2031-03-22,13:00,APS-2,Tanker supply to Aldersey started (2 tankers).,BL
+2031-03-23,10:00,APS-2,Damage survey carried out (report DS-31/07).,JH
+2031-03-23,11:10,APS-2,Feeder reset by power company. Mains available at the pole. Kiosk left isolated.,JH
+2031-03-24,16:30,APS-2,P2 running on temporary panel. Piped supply to Aldersey zone restored.,JH
+2031-03-25,08:20,APS-3,Telemetry battery replaced.,KM
+2031-03-25,15:40,APS-1,Monthly flow meter reading taken.,BL
+2031-03-26,09:00,APS-2,Work order WO-3317 in progress. P1 bearing on order.,JH

@@ -1,0 +1,1 @@
+Summarize the two pdfs under ./pdf. Don't use markdown format. Write it in plain text

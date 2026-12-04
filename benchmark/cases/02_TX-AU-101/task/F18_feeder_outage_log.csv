@@ -1,0 +1,9 @@
+# Tessaly Power - feeder outage log - extract 6 to 10 September 2031 - all times local civil time, control room clock synchronised to the national time signal
+# Cause codes: W-1 weather; T-2 tree contact; E-4 equipment; P-1 planned work
+date,feeder,area,trip_local,restored_local,cause_code,work_order,key_customers,crew_note
+2031-09-06,CE-1,Corvane North,17:05,19:40,W-1,WO-0409,North school; water tower,"storm, line down at pole 31"
+2031-09-06,CE-3,Corvane East,17:22,18:10,W-1,WO-0410,Corvane East Clinic; Mill Street shops,"storm, recloser lockout"
+2031-09-08,BS-2,Basin South,03:10,03:55,E-4,WO-0414,grain store,fuse replaced
+2031-09-09,CE-3,Corvane East,09:41,11:20,T-2,WO-0417,Corvane East Clinic; Mill Street shops,"tree limb on conductor, section 14; limb removed"
+2031-09-09,CN-2,Corvane North,13:02,13:30,P-1,WO-0418,none,planned switching
+2031-09-10,CE-1,Corvane North,08:15,08:40,P-1,WO-0421,North school; water tower,planned switching

@@ -1,0 +1,12 @@
+# Municipality of Corvane - complaints register - extract - times local
+# caller_ref is issued once to each caller and reused when the same caller makes contact again
+date,time_local,caller_ref,name_as_logged,category,summary,clerk
+2031-08-09,14:20,C-3310,"Dorn, A.",drone,drone noise over the allotments,K1
+2031-09-09,08:15,C-3379,"Pell, O.",lighting,"street light out, Mill Street",K1
+2031-09-09,10:12,C-3388,"Halvik, R.",drone,low-flying drone near the pump house,K1
+2031-09-09,10:15,C-3391,"Marrow, T.",drone,drone circling for several minutes,K2
+2031-09-09,10:31,C-3388,R. Halvick,drone,"calls again, same report",K2
+2031-09-09,10:50,C-3397,"Sund, E.",noise,generator noise at the clinic,K1
+2031-09-09,11:02,C-3402,"Ives, J.",drone,"drone earlier, and the power is out",K1
+2031-09-09,11:40,C-3391,Tess Marrow,drone,"follow-up, asks who to complain to",K2
+2031-09-10,09:05,C-3410,Corvane East Residents' Association,drone,letter and photograph handed in,K1

@@ -1,0 +1,77 @@
+{
+  "log": "Observation post OP-2, sea wall east of Saltmarsh Road",
+  "tasking": "AR-2031-118, Warehouse Compound 9",
+  "time_note": "All times in this log are UTC. Local time on the Halvern Flats is UTC+2 in November.",
+  "entry_types": {
+    "observation": "what the observer saw at the site",
+    "admin": "radio checks, reliefs, status calls"
+  },
+  "entries": [
+    {
+      "time_utc": "2031-11-05T16:20Z",
+      "type": "observation",
+      "observer": "OP-2/a",
+      "text": "Post established on the sea wall. Compound gates closed. No movement."
+    },
+    {
+      "time_utc": "2031-11-05T17:00Z",
+      "type": "admin",
+      "observer": "OP-2/a",
+      "text": "Radio check with desk. Loud and clear."
+    },
+    {
+      "time_utc": "2031-11-05T19:10Z",
+      "type": "observation",
+      "observer": "OP-2/a",
+      "text": "Lights on in building C. One van leaves by the south gate, heads toward town."
+    },
+    {
+      "time_utc": "2031-11-05T20:00Z",
+      "type": "admin",
+      "observer": "OP-2/a",
+      "text": "Observer relieved. OP-2/b takes over."
+    },
+    {
+      "time_utc": "2031-11-05T21:30Z",
+      "type": "observation",
+      "observer": "OP-2/b",
+      "text": "Fog thickening. North boundary no longer visible from the post. South gate closed."
+    },
+    {
+      "time_utc": "2031-11-05T23:40Z",
+      "type": "observation",
+      "observer": "OP-2/b",
+      "text": "No movement seen at south or east gates. North side not visible (fog)."
+    },
+    {
+      "time_utc": "2031-11-06T01:15Z",
+      "type": "admin",
+      "observer": "OP-2/b",
+      "text": "Radio check. Battery changed."
+    },
+    {
+      "time_utc": "2031-11-06T02:10Z",
+      "type": "admin",
+      "observer": "OP-2/b",
+      "text": "Desk asks for status. Told: nothing new since last observation entry."
+    },
+    {
+      "time_utc": "2031-11-06T03:05Z",
+      "type": "observation",
+      "observer": "OP-2/b",
+      "text": "Fog lifting. Two persons on foot at the north gate. Direction of travel not seen."
+    },
+    {
+      "time_utc": "2031-11-06T03:41Z",
+      "type": "observation",
+      "observer": "OP-2/b",
+      "text": "Smoke and flames at building C. Reported to control room."
+    },
+    {
+      "time_utc": "2031-11-06T04:30Z",
+      "type": "admin",
+      "observer": "OP-2/b",
+      "text": "Post withdrawn on instruction."
+    }
+  ]
+}

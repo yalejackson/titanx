@@ -1,0 +1,13 @@
+call_id,received_utc,summary,status_utc
+HL-01,08:55,caller cannot reach a relative who was going to Old Quay,open
+HL-02,09:03,caller cannot reach a relative who was going to Old Quay,open
+HL-03,09:10,caller cannot reach a relative who was going to Old Quay,located 11:20
+HL-04,09:18,caller cannot reach a relative who was going to Old Quay,open
+HL-05,09:31,caller cannot reach a relative who was going to Old Quay,open
+HL-06,09:44,caller cannot reach a relative who was going to Old Quay,open
+HL-07,09:52,caller cannot reach a relative who was going to Old Quay,located 11:20
+HL-08,10:06,caller cannot reach a relative who was going to Old Quay,open
+HL-09,10:15,caller cannot reach a relative who was going to Old Quay,open
+HL-10,10:27,caller cannot reach a relative who was going to Old Quay,located 11:20
+HL-11,10:39,caller cannot reach a relative who was going to Old Quay,open
+HL-12,10:50,caller cannot reach a relative who was going to Old Quay,open

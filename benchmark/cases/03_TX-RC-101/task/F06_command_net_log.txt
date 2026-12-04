@@ -1,0 +1,18 @@
+NORTHERN SECTOR COMMAND - COMMAND NET LOG (EXTRACT)
+OPERATION GREYWATER - 22 MAR 2031
+Times are date-time groups (day, hour, minute) in Zulu time. Local time at Dunmere is Zulu plus 2 hours.
+
+220330Z ANVIL 1: Cordon in place at crossing as per sketch.
+220352Z ANVIL 2: Loud report vicinity pump house. Lights out in Aldersey.
+220405Z CONTROL: Acknowledged. Continue.
+220420Z ANVIL 3: Vehicle check point quiet. Two farm vehicles turned back.
+220428Z ANVIL 1: Radio check. Weak signal from ANVIL 2 near pump house.
+220440Z MP2: Treating walking wounded. Details to follow.
+220455Z ANVIL 2: Several persons moving [one word unclear: "toward" or "from"] pump house.
+220515Z LOGISTICS: Fuel resupply delayed until 0900Z.
+220545Z MP2: Sitrep. Two unit members and three non-unit persons treated. Status of non-unit persons not assessed.
+220600Z ANVIL 3: School bus waiting at check point. Held until cordon lifts.
+220610Z ANVIL 1: Cordon lifted. All call signs returning.
+220640Z LOGISTICS: Recovery vehicle requested for Corran depot.
+220715Z CONTROL: Relay from Dunmere Water Board duty officer. Pumping Station No. 2 offline since early morning, supply to Aldersey lost, damage suspected. Passed to harm reporting cell.
+220730Z CONTROL: Net closed.

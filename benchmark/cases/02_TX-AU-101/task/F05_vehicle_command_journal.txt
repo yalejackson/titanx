@@ -1,0 +1,17 @@
+VEHICLE COMMAND JOURNAL - EXTRACT
+Airframe serial: H4-0931
+Flight date: 9 September 2031
+Times: UTC
+Downloaded after landing by maintenance duty.
+RX = command received on board. EXEC = command carried out on board.
+
+07:20:01.2  RX    seq 2284  TAKEOFF-AUTH
+07:20:01.9  EXEC  seq 2284  TAKEOFF-AUTH
+07:31:10.0  RX    seq 2287  CAM-MODE WIDE
+07:31:10.4  EXEC  seq 2287  CAM-MODE WIDE
+08:01:50.4  RX    seq 2290  CAM-STOW
+08:01:51.0  EXEC  seq 2290  CAM-STOW
+08:09:52.1  RX    seq 2291  RTB
+08:09:53.0  EXEC  seq 2291  RTB (mode LINK-LOSS HOLD > RTB)
+08:40:55.3  AUTO  seq -     LANDING SEQUENCE
+08:41:22.8  AUTO  seq -     ON GROUND

@@ -1,0 +1,6 @@
+frame_ref,tasked_utc,status,delivered_to_desk_utc,capture_time,remarks
+IMG-4302,2031-10-11 08:00,delivered,2031-10-13 10:05,see frame stamp,routine district coverage
+IMG-4455,2031-10-30 09:30,delivered,2031-10-31 15:40,see frame stamp,harbour mouth only; does not cover Saltmarsh Road
+IMG-4471,2031-11-01 07:15,delivered,2031-11-05 14:20,see frame stamp,Saltmarsh Road; delivery delayed by ground station fault
+IMG-4490,2031-11-05 19:20,cancelled 2031-11-06 06:00 (weather); not captured,,,re-task requested by Assessment Desk
+IMG-4493,2031-11-06 11:00,delivered,2031-11-07 07:10,see frame stamp,post-incident coverage

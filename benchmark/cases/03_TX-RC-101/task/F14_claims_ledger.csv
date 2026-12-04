@@ -1,0 +1,6 @@
+claim_ref,date_received,claimant,subject,amount_claimed_cr,status,note
+CL-0088,2031-02-10,Brandel Haulage,"vehicle collision, Corran depot gate",2300,paid,settled 2031-03-03
+CL-0091,2031-03-23,"Hale, M.","personal injury, 22 March",4200,received,awaiting harm register outcome
+CL-0092,2031-03-24,Dunmere Water Board,"Pumping Station No. 2, control kiosk and panel",18400,received,liability not determined
+CL-0093,2031-03-24,"Orrin, S.","personal injury, 22 March",1150,received,awaiting harm register outcome
+CL-0094,2031-03-26,Pell Farm,boundary fence,600,rejected,claimant dates damage to 2 March
