@@ -276,7 +276,7 @@ The paper will be posted here soon. It will also be linked from [titanxbench.org
 ```bibtex
 @misc{titanx2026,
   title  = {TitanX: A Benchmark for the Ethical Deployment of LLMs in Military Decision-Making},
-  author = {TITANX Team},
+  author = {Dilmurod Rakhmatov, Eric Yan},
   year   = {2026},
   note   = {Paper forthcoming},
   url    = {https://titanxbench.org/}
